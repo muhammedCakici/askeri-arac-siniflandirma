@@ -1,0 +1,21 @@
+0% 0/20 [00:00<?, ?it/s]Epok 1 | egitim_kaybi: 1.6039 | egitim_dogrulugu: 0.2414 | test_kaybi: 1.5964 | test_dogrulugu: 0.2547
+  5% 1/20 [00:48<15:26, 48.79s/it]Epok 2 | egitim_kaybi: 1.5929 | egitim_dogrulugu: 0.2666 | test_kaybi: 1.5772 | test_dogrulugu: 0.2682
+ 10% 2/20 [01:31<13:35, 45.29s/it]Epok 3 | egitim_kaybi: 1.5770 | egitim_dogrulugu: 0.2914 | test_kaybi: 1.5834 | test_dogrulugu: 0.2661
+ 15% 3/20 [02:14<12:29, 44.10s/it]Epok 4 | egitim_kaybi: 1.5720 | egitim_dogrulugu: 0.2941 | test_kaybi: 1.5514 | test_dogrulugu: 0.2969
+ 20% 4/20 [02:57<11:39, 43.72s/it]Epok 5 | egitim_kaybi: 1.5320 | egitim_dogrulugu: 0.3268 | test_kaybi: 1.4924 | test_dogrulugu: 0.3448
+ 25% 5/20 [03:40<10:53, 43.53s/it]Epok 6 | egitim_kaybi: 1.5320 | egitim_dogrulugu: 0.3203 | test_kaybi: 1.5147 | test_dogrulugu: 0.3307
+ 30% 6/20 [04:22<10:03, 43.10s/it]Epok 7 | egitim_kaybi: 1.5033 | egitim_dogrulugu: 0.3468 | test_kaybi: 1.4437 | test_dogrulugu: 0.3776
+ 35% 7/20 [05:04<09:14, 42.65s/it]Epok 8 | egitim_kaybi: 1.4591 | egitim_dogrulugu: 0.3758 | test_kaybi: 1.3696 | test_dogrulugu: 0.4297
+ 40% 8/20 [05:46<08:29, 42.47s/it]Epok 9 | egitim_kaybi: 1.4241 | egitim_dogrulugu: 0.3976 | test_kaybi: 1.3451 | test_dogrulugu: 0.4417
+ 45% 9/20 [06:29<07:48, 42.59s/it]Epok 10 | egitim_kaybi: 1.3871 | egitim_dogrulugu: 0.4189 | test_kaybi: 1.3222 | test_dogrulugu: 0.4738
+ 50% 10/20 [07:11<07:04, 42.42s/it]Epok 11 | egitim_kaybi: 1.3510 | egitim_dogrulugu: 0.4498 | test_kaybi: 1.3036 | test_dogrulugu: 0.4688
+ 55% 11/20 [07:54<06:22, 42.46s/it]Epok 12 | egitim_kaybi: 1.3177 | egitim_dogrulugu: 0.4682 | test_kaybi: 1.2581 | test_dogrulugu: 0.4833
+ 60% 12/20 [08:38<05:43, 42.99s/it]Epok 13 | egitim_kaybi: 1.2939 | egitim_dogrulugu: 0.4782 | test_kaybi: 1.2191 | test_dogrulugu: 0.5115
+ 65% 13/20 [09:21<05:01, 43.10s/it]Epok 14 | egitim_kaybi: 1.2377 | egitim_dogrulugu: 0.5155 | test_kaybi: 1.2005 | test_dogrulugu: 0.5197
+ 70% 14/20 [10:04<04:18, 43.06s/it]Epok 15 | egitim_kaybi: 1.2138 | egitim_dogrulugu: 0.5258 | test_kaybi: 1.1554 | test_dogrulugu: 0.5493
+ 75% 15/20 [10:48<03:35, 43.17s/it]Epok 16 | egitim_kaybi: 1.2091 | egitim_dogrulugu: 0.5262 | test_kaybi: 1.1660 | test_dogrulugu: 0.5467
+ 80% 16/20 [11:30<02:52, 43.07s/it]Epok 17 | egitim_kaybi: 1.1706 | egitim_dogrulugu: 0.5459 | test_kaybi: 1.1270 | test_dogrulugu: 0.5535
+ 85% 17/20 [12:13<02:08, 42.95s/it]Epok 18 | egitim_kaybi: 1.1410 | egitim_dogrulugu: 0.5548 | test_kaybi: 1.0894 | test_dogrulugu: 0.5779
+ 90% 18/20 [12:56<01:25, 42.93s/it]Epok 19 | egitim_kaybi: 1.1252 | egitim_dogrulugu: 0.5681 | test_kaybi: 1.1141 | test_dogrulugu: 0.5593
+ 95% 19/20 [13:39<00:42, 42.93s/it]Epok 20 | egitim_kaybi: 1.1218 | egitim_dogrulugu: 0.5785 | test_kaybi: 1.0822 | test_dogrulugu: 0.5758
+100% 20/20 [14:22<00:00, 43.13s/it]
