@@ -2,7 +2,7 @@
 
 TinyVGG mimarisine dayanan, PyTorch ile eğitilmiş basit bir CNN modeli. Görselleri **askeri kamyon, ZPT, tank, hafif araç ve uçaksavar** olmak üzere 5 sınıfa ayırıyor.
 
-![Eğitim Grafiği](assets/egitim_grafigi.png)
+![Eğitim Grafiği](egitim_grafigi.png)
 
 ## 📌 Proje Hakkında
 
